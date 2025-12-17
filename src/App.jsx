@@ -42,7 +42,7 @@ import Dashboard from './components/Dashboard';
 import Login from './components/Login';
 
 import BusinessHours from './components/BusinessHours';
-import Reviews from './components/reviews'; 
+import Reviews from './components/Reviews'; 
 import './App.css';
 
 function App() {
